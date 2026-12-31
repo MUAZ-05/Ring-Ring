@@ -1,0 +1,14 @@
+:root{--plum:#3b1446;--gold:#f4b21b}
+body{font-family:Figtree,system-ui,sans-serif;background:#fbf9fc}
+h1,h2,.brand{font-family:'Young Serif',Georgia,serif;color:var(--plum)}
+h2{font-size:1.4rem;margin:1.5rem 0 1rem}
+.bar{background:var(--plum)}
+.bar .brand{color:var(--gold);font-size:1.5rem;text-decoration:none}
+.bar .nav-link{color:#fff}
+.bar .nav-link.active{color:var(--gold);text-decoration:underline}
+.hero{padding:3rem 0;border-bottom:4px solid var(--gold)}
+.hero h1{font-size:clamp(2rem,6vw,4rem)}
+.box{background:#fff;border:1px solid #e6dcea;border-radius:.5rem;padding:1rem;height:100%}
+.box strong{display:block;font-size:1.5rem;color:var(--plum)}
+.login{max-width:22rem}
+.chart{position:relative;height:320px}
